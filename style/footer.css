@@ -1,0 +1,31 @@
+.site-footer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 76px;
+    padding: 18px 20px;
+    background: linear-gradient(110deg, #10342A, #191b1d);
+    border-top: 1px solid #FFEB00;
+    box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.22);
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+    color: #b8b8b8;
+    font-size: 13px;
+}
+
+.youtube-link {
+    position: absolute;
+    right: 20px;
+    bottom: 18px;
+    display: inline-flex;
+}
+
+.youtube-link img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
