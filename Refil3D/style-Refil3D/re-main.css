@@ -102,7 +102,9 @@ a:hover {
 }
 
 .about,
-.problematique {
+.problematique,
+.machine,
+.equipe {
     display: grid;
     min-height: 70vh;
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
@@ -111,12 +113,14 @@ a:hover {
     padding: clamp(72px, 10vw, 144px) clamp(24px, 10vw, 160px);
 }
 
-.about {
+.about,
+.problematique {
     background: #F1F1E9;
     color: #202522;
 }
 
-.problematique {
+.machine,
+.equipe {
     background: #202522;
     color: #F1F1E9;
 }
@@ -134,12 +138,20 @@ a:hover {
     color: #65705E;
 }
 
-.about__content h2 {
-    margin: 22px 0;
-    font-size: clamp(2.8rem, 6vw, 5.5rem);
+.problematique h2,
+.machine h2,
+.about h2,
+.equipe h2 {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 4rem);
     font-weight: 800;
     letter-spacing: -0.075em;
     line-height: 0.98;
+}
+
+.machine h2,
+.equipe h2 {
+    color: #A3D65C;
 }
 
 .about__content > p:not(.eyebrow) {
@@ -181,7 +193,9 @@ a:hover {
     }
 
     .about,
-    .problematique {
+    .problematique,
+    .machine,
+    .equipe {
         min-height: auto;
         grid-template-columns: 1fr;
         gap: 44px;
