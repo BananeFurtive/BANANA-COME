@@ -61,6 +61,11 @@ a {
     text-decoration: none;
 }
 
+.a-spec {
+    color: #f3ebdd;
+    text-decoration: underline;
+}
+
 .button {
     display: inline-block;
     padding: 10px 24px;

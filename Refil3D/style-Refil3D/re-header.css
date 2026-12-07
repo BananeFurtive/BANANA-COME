@@ -1,0 +1,41 @@
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 64px;
+    padding: 8px clamp(20px, 6vw, 88px);
+    background: linear-gradient(110deg, #202522, #191d1b);
+    border-bottom: 1px solid #343D37;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.22);
+    transition: transform 220ms ease;
+}
+
+.site-header--hidden {
+    transform: translateY(-100%);
+}
+
+.brand h1 {
+    margin: 0;
+    color: #A3D65C;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    -webkit-text-stroke: 1.5px currentColor;
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(12px, 2vw, 28px);
+}
+
+.site-nav a {
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+}
