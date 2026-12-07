@@ -101,15 +101,24 @@ a:hover {
     color: #202522;
 }
 
-.about {
+.about,
+.problematique {
     display: grid;
     min-height: 70vh;
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
     align-items: center;
     gap: clamp(48px, 9vw, 140px);
     padding: clamp(72px, 10vw, 144px) clamp(24px, 10vw, 160px);
+}
+
+.about {
     background: #F1F1E9;
     color: #202522;
+}
+
+.problematique {
+    background: #202522;
+    color: #F1F1E9;
 }
 
 .about__visual::after {
@@ -171,7 +180,8 @@ a:hover {
         font-size: 27vw;
     }
 
-    .about {
+    .about,
+    .problematique {
         min-height: auto;
         grid-template-columns: 1fr;
         gap: 44px;
@@ -191,3 +201,5 @@ a:hover {
         transition-duration: 0.01ms !important;
     }
 }
+
+
